@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="t d">
+<title id="t">status: unstoppable</title>
+<desc id="d">booting future… ok. loading scalable systems… ok. initializing architecture… ok. status: unstoppable.</desc>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+  </pattern>
+  <clipPath id="card"><rect width="1000" height="190" rx="18"/></clipPath>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<style>
+  text{font-family:ui-monospace,'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+  .ln{animation:ln .35s steps(2) backwards}
+  @keyframes ln{from{opacity:0}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="190" fill="#0A0E14"/>
+  <rect width="1000" height="190" fill="url(#grid)"/>
+  
+  <g>
+  <rect y="0" width="1000" height="44" fill="#0E141D"/>
+  <path d="M0 44H1000" stroke="#1C2633"/>
+  <text x="28" y="27" font-size="12.5" fill="#7D8A9A"><tspan fill="#22D3EE">sid@prod-01</tspan>:~$ ./shutdown --graceful</text>
+  <text x="972" y="27" font-size="12" fill="#7D8A9A" text-anchor="end">session will resume on next visit</text>
+</g>
+  <text x="48" y="76" font-size="14" fill="#7D8A9A" class="ln" style="animation-delay:0.3s"><tspan fill="#22D3EE">&gt;</tspan> booting future <tspan fill="#4A5566">....................</tspan> <tspan fill="#4ADE80" font-weight="700">[ OK ]</tspan></text>
+  <text x="48" y="102" font-size="14" fill="#7D8A9A" class="ln" style="animation-delay:0.9s"><tspan fill="#22D3EE">&gt;</tspan> loading scalable systems <tspan fill="#4A5566">..........</tspan> <tspan fill="#4ADE80" font-weight="700">[ OK ]</tspan></text>
+  <text x="48" y="128" font-size="14" fill="#7D8A9A" class="ln" style="animation-delay:1.5s"><tspan fill="#22D3EE">&gt;</tspan> initializing architecture <tspan fill="#4A5566">.........</tspan> <tspan fill="#4ADE80" font-weight="700">[ OK ]</tspan></text>
+  <g class="ln" style="animation-delay:2.1s">
+    <text x="48" y="162" font-size="18" font-weight="800" fill="#E6EDF3"><tspan fill="#22D3EE">&gt;</tspan> status: <tspan fill="#22D3EE" filter="url(#glow)">unstoppable</tspan><tspan fill="#22D3EE" class="blink"> █</tspan></text>
+  </g>
+  <text x="952" y="164" font-size="11" fill="#4A5566" text-anchor="end">connection to sid closed. see you in prod.</text>
+</g>
+<rect x=".5" y=".5" width="999" height="189" rx="17.5" fill="none" stroke="#1C2633"/>
+</svg>

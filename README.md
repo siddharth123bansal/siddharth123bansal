@@ -1,241 +1,88 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:111827,100:00F7FF&height=220&section=header&text=Siddharth%20Bansal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20ARCHITECT%20%7C%20BACKEND%20ENGINEER%20%7C%20AI%20BUILDER&descAlignY=58&descSize=16"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Designing+Systems+That+Shouldn't+Work...But+Do;Distributed+Architectures+%7C+ERP+%7C+AI+Automation;Building+Infrastructure+Like+a+Madman;Scaling+Beyond+The+Expected;Code.+Chaos.+Architecture." />
+<img src="./assets/hero.svg" width="100%" alt="SID//OS — Siddharth Bansal · System Architect / Backend Engineer / AI Builder · Designing systems that shouldn't work… but do."/>
 
 </div>
 
----
+&nbsp;
 
-<div align="center">
+### `01` &nbsp;handshake
 
-```txt
-███████╗██╗██████╗
-██╔════╝██║██╔══██╗
-███████╗██║██║  ██║
-╚════██║██║██║  ██║
-███████║██║██████╔╝
-╚══════╝╚═╝╚═════╝
-
-> SYSTEMS ENGINEER
-> MICROSERVICES ADDICT
-> ERP ARCHITECT
-> AI AUTOMATION BUILDER
+```http
+GET /v1/engineers/siddharth HTTP/2
+Host: github.com
+Accept: application/json
 ```
 
-</div>
-
----
-
-# `/dev/siddharth`
-
-```yaml
-class Developer:
-  name: 'Siddharth Bansal'
-
-  role:
-    - System Architect
-    - Backend Engineer
-    - Android Developer
-    - Infrastructure Builder
-
-  building:
-    - Enterprise ERP Ecosystem
-    - AI Reconciliation Engines
-    - Distributed Microservices
-    - Scalable Financial Systems
-    - Automation Infrastructure
-
-  obsessions:
-    - Scale
-    - Performance
-    - System Design
-    - Clean Architecture
-    - Automation
-
-  mindset: 'If it can be automated, it should be.'
+```json
+{
+  "name": "Siddharth Bansal",
+  "roles": [
+    "System Architect",
+    "Backend Engineer",
+    "Android Developer",
+    "Infrastructure Builder"
+  ],
+  "currently_building": [
+    "Enterprise ERP Ecosystem",
+    "AI Reconciliation Engines",
+    "Distributed Microservices",
+    "Scalable Financial Systems",
+    "Automation Infrastructure"
+  ],
+  "obsessions": ["scale", "performance", "system design",
+                 "clean architecture", "automation"],
+  "mindset": "If it can be automated, it should be."
+}
 ```
 
----
+&nbsp;
 
-# ⚡ ACTIVE MODULES
+### `02` &nbsp;network map
+
+<div align="center">
+<img src="./assets/stack-map.svg" width="100%" alt="Tech stack as a metro map — Backend line: Node.js, TypeScript, Fastify, Express, Docker, GraphQL, PostgreSQL, Queues, WebSockets, Redis · Infra line: Linux, Git, NGINX, Docker, AWS, Terraform, Automation, Ansible, CI/CD · AI line: OCR pipelines, PDF intelligence, document parsing, reconciliation, AI agents · Client line: JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Kotlin, Android, Firebase · Data spur: PostgreSQL, MongoDB, MySQL"/>
+</div>
+
+&nbsp;
+
+### `03` &nbsp;status
+
+<div align="center">
+<img src="./assets/status.svg" width="100%" alt="Status page — all systems operational: Enterprise ERP Ecosystem, AI Reconciliation Engine, Distributed Microservices, Scalable Financial Systems, Automation Infrastructure"/>
+</div>
+
+&nbsp;
+
+### `04` &nbsp;commit telemetry
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddharth123bansal/siddharth123bansal/output/github-contribution-grid-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/siddharth123bansal/siddharth123bansal/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
+</picture>
+</div>
+
+&nbsp;
+
+### `05` &nbsp;philosophy
+
+<div align="center">
+<img src="./assets/philosophy.svg" width="100%" alt="git log --graph: init — write code (good developer) → branch 'systems': survive scale, survive chaos, survive time → merged into main as great engineer. A good developer writes code. A great engineer builds systems that survive scale, chaos, and time."/>
+</div>
+
+&nbsp;
+
+### `06` &nbsp;open a connection
 
 <div align="center">
 
-<table width="100%">
+<a href="https://linkedin.com/in/siddharth-bansal-945b77201"><img src="./assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://instagram.com/bsiddharth1302"><img src="./assets/btn-instagram.svg" height="56" alt="Instagram"/></a>
 
-<tr>
+&nbsp;
 
-<td width="50%" valign="top">
-
-## 🧠 Backend Systems
-
-```bash
-Node.js
-TypeScript
-Fastify
-Express.js
-GraphQL
-Apollo Server
-Microservices
-REST APIs
-Event Architectures
-Authentication Systems
-Queue Processing
-WebSockets
-Scalable Backends
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-## ⚙ Infrastructure
-
-```bash
-AWS
-Docker
-Linux
-CI/CD
-NGINX
-Cloud Architecture
-DevOps
-System Design
-Scalable APIs
-Performance Optimization
-Server Management
-Infrastructure Automation
-```
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## 🤖 AI / Automation
-
-```bash
-OCR Pipelines
-AI Agents
-PDF Intelligence
-AI Reconciliation
-Workflow Automation
-Document Parsing
-Automation Pipelines
-Data Extraction
-AI Integrations
-Intelligent Processing
-Financial Automation
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-## 📱 Mobile / Frontend
-
-```bash
-Android
-Kotlin
-React
-Next.js
-TailwindCSS
-Responsive UI
-Modern Interfaces
-State Management
-Frontend Architecture
-Cross Platform Apps
-UI/UX Systems
-```
-
-</td>
-
-</tr>
-
-</table>
+<img src="./assets/footer.svg" width="100%" alt="booting future… ok · loading scalable systems… ok · initializing architecture… ok · status: unstoppable"/>
 
 </div>
-
----
-
-# 🛠 TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,kotlin,java,c,cpp,react,nextjs,vite,nodejs,graphql,docker,linux,aws,postgres,mongodb,mysql,redis,firebase,androidstudio,terraform,ansible,git&perline=11" />
-
-</div>
-
----
-
-# 📊 SYSTEM TELEMETRY
-
-<div align="center">
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=siddharth123bansal&theme=radical&hide_border=true&background=0D1117"/>
-
-</div>
-
-<div align="center">
-
-</div>
-
----
-
-# 🏴 ENGINEERING PHILOSOPHY
-
-<div align="center">
-
-```txt
-A good developer writes code.
-
-A great engineer builds systems
-that survive scale, chaos, and time.
-```
-
-</div>
-
----
-
-# 🌐 NETWORK
-
-<div align="center">
-
-<a href="https://linkedin.com/in/siddharth-bansal-945b77201">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00F7FF"/>
-</a>
-
-<a href="https://instagram.com/bsiddharth1302">
-<img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=00F7FF"/>
-</a>
-
-</div>
-
----
-
-# 🏆 ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=siddharth123bansal&theme=matrix&no-frame=true&margin-w=8&row=1"/>
-
-</div>
-
----
-
-<div align="center">
-
-```bash
-> booting future...
-> loading scalable systems...
-> initializing architecture...
-> status: unstoppable
-```
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:111827&height=120&section=footer"/>

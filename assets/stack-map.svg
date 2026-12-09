@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+<title id="t">Stack Transit Map</title>
+<desc id="d">Tech stack drawn as a metro map. Backend line: Node.js, TypeScript, Fastify, Express, Docker, GraphQL, PostgreSQL, Queues, WebSockets, Redis. Infra line: Linux, Git, NGINX, Docker, AWS, Terraform, Automation, Ansible, CI/CD. AI line: OCR Pipelines, PDF Intelligence, Document Parsing, Reconciliation, AI Agents, Queues, Automation. Client line: JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Kotlin, Android, Firebase. Data spur: PostgreSQL, MongoDB, MySQL.</desc>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+  </pattern>
+  <clipPath id="card"><rect width="1000" height="620" rx="18"/></clipPath>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<style>
+  text{font-family:ui-monospace,'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="620" fill="#0A0E14"/>
+  <rect width="1000" height="620" fill="url(#grid)"/>
+  
+  <text x="40" y="48" font-size="14" font-weight="800" fill="#E6EDF3" letter-spacing="4">STACK TRANSIT AUTHORITY</text>
+  <text x="40" y="70" font-size="12" fill="#7D8A9A">network map · 5 lines · 33 stations · <tspan fill="#4ADE80">all lines running</tspan></text>
+  <text x="960" y="48" font-size="11" fill="#7D8A9A" text-anchor="end" letter-spacing="2">ZONE 1 · PRODUCTION</text>
+  <text x="960" y="70" font-size="11" fill="#4A5566" text-anchor="end">mind the gap between dev and prod</text>
+  <path d="M100,300 H930" fill="none" stroke="#22D3EE" stroke-opacity=".18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90,150 H290 L440,300 L540,400 H930" fill="none" stroke="#FBBF24" stroke-opacity=".18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380,110 H712 Q740,110 740,138 V400" fill="none" stroke="#F472B6" stroke-opacity=".18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190,215 V410 L280,500 H800" fill="none" stroke="#4ADE80" stroke-opacity=".18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M620,300 V180" fill="none" stroke="#A78BFA" stroke-opacity=".18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="L0" d="M100,300 H930" fill="none" stroke="#22D3EE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="L1" d="M90,150 H290 L440,300 L540,400 H930" fill="none" stroke="#FBBF24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="L2" d="M380,110 H712 Q740,110 740,138 V400" fill="none" stroke="#F472B6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="L3" d="M190,215 V410 L280,500 H800" fill="none" stroke="#4ADE80" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="L4" d="M620,300 V180" fill="none" stroke="#A78BFA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#glow)"><rect x="-8" y="-3" width="16" height="6" rx="3" fill="#fff"/><animateMotion dur="11s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#L0"/></animateMotion></g>
+  <g filter="url(#glow)"><rect x="-8" y="-3" width="16" height="6" rx="3" fill="#fff"/><animateMotion dur="13s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#L1"/></animateMotion></g>
+  <g filter="url(#glow)"><rect x="-8" y="-3" width="16" height="6" rx="3" fill="#fff"/><animateMotion dur="10s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#L2"/></animateMotion></g>
+  <g filter="url(#glow)"><rect x="-8" y="-3" width="16" height="6" rx="3" fill="#fff"/><animateMotion dur="12s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#L3"/></animateMotion></g>
+  <g filter="url(#glow)"><rect x="-8" y="-3" width="16" height="6" rx="3" fill="#fff"/><animateMotion dur="5s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#L4"/></animateMotion></g>
+  <circle cx="100" cy="300" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="100" y="286" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Node.js</text>
+  <circle cx="275" cy="300" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="275" y="286" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Fastify</text>
+  <circle cx="360" cy="300" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="360" y="326" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Express</text>
+  <circle cx="530" cy="300" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="530" y="326" text-anchor="middle" font-size="11.5" fill="#C3CCD6">GraphQL</text>
+  <circle cx="840" cy="300" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="840" y="286" text-anchor="middle" font-size="11.5" fill="#C3CCD6">WebSockets</text>
+  <circle cx="930" cy="300" r="7.5" fill="#0A0E14" stroke="#22D3EE" stroke-width="3.5"/><circle cx="930" cy="300" r="2.5" fill="#22D3EE"/><text x="930" y="328" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">Redis</text>
+  <circle cx="90" cy="150" r="7.5" fill="#0A0E14" stroke="#FBBF24" stroke-width="3.5"/><circle cx="90" cy="150" r="2.5" fill="#FBBF24"/><text x="90" y="134" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">Linux</text>
+  <circle cx="170" cy="150" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="170" y="136" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Git</text>
+  <circle cx="250" cy="150" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="250" y="136" text-anchor="middle" font-size="11.5" fill="#C3CCD6">NGINX</text>
+  <circle cx="600" cy="400" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="600" y="426" text-anchor="middle" font-size="11.5" fill="#C3CCD6">AWS</text>
+  <circle cx="670" cy="400" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="670" y="386" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Terraform</text>
+  <circle cx="830" cy="400" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="830" y="386" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Ansible</text>
+  <circle cx="930" cy="400" r="7.5" fill="#0A0E14" stroke="#FBBF24" stroke-width="3.5"/><circle cx="930" cy="400" r="2.5" fill="#FBBF24"/><text x="930" y="428" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">CI/CD</text>
+  <circle cx="380" cy="110" r="7.5" fill="#0A0E14" stroke="#F472B6" stroke-width="3.5"/><circle cx="380" cy="110" r="2.5" fill="#F472B6"/><text x="380" y="94" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">OCR Pipelines</text>
+  <circle cx="470" cy="110" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="470" y="136" text-anchor="middle" font-size="11.5" fill="#C3CCD6">PDF Intel</text>
+  <circle cx="560" cy="110" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="560" y="96" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Doc Parsing</text>
+  <circle cx="650" cy="110" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="650" y="136" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Reconciliation</text>
+  <circle cx="740" cy="205" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="756" y="209" text-anchor="start" font-size="11.5" fill="#C3CCD6">AI Agents</text>
+  <circle cx="190" cy="215" r="7.5" fill="#0A0E14" stroke="#4ADE80" stroke-width="3.5"/><circle cx="190" cy="215" r="2.5" fill="#4ADE80"/><text x="172" y="219" text-anchor="end" font-size="11.5" fill="#E6EDF3" font-weight="700">JavaScript</text>
+  <circle cx="190" cy="372" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="174" y="376" text-anchor="end" font-size="11.5" fill="#C3CCD6">React</text>
+  <circle cx="330" cy="500" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="330" y="526" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Next.js</text>
+  <circle cx="420" cy="500" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="420" y="526" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Vite</text>
+  <circle cx="510" cy="500" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="510" y="526" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Tailwind</text>
+  <circle cx="610" cy="500" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="610" y="526" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Kotlin</text>
+  <circle cx="700" cy="500" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="700" y="526" text-anchor="middle" font-size="11.5" fill="#C3CCD6">Android</text>
+  <circle cx="800" cy="500" r="7.5" fill="#0A0E14" stroke="#4ADE80" stroke-width="3.5"/><circle cx="800" cy="500" r="2.5" fill="#4ADE80"/><text x="800" y="528" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">Firebase</text>
+  <circle cx="620" cy="240" r="5" fill="#0A0E14" stroke="#fff" stroke-width="2.5"/><text x="636" y="244" text-anchor="start" font-size="11.5" fill="#C3CCD6">MongoDB</text>
+  <circle cx="620" cy="180" r="7.5" fill="#0A0E14" stroke="#A78BFA" stroke-width="3.5"/><circle cx="620" cy="180" r="2.5" fill="#A78BFA"/><text x="638" y="184" text-anchor="start" font-size="11.5" fill="#E6EDF3" font-weight="700">MySQL</text>
+  <circle cx="190" cy="300" r="11" fill="#0A0E14" stroke="#fff" stroke-width="2"/><circle cx="190" cy="300" r="6.5" fill="#fff"/><text x="202" y="330" text-anchor="start" font-size="11.5" fill="#E6EDF3" font-weight="700">TypeScript</text>
+  <circle cx="440" cy="300" r="11" fill="#0A0E14" stroke="#fff" stroke-width="2"/><circle cx="440" cy="300" r="6.5" fill="#fff"/><text x="452" y="282" text-anchor="start" font-size="11.5" fill="#E6EDF3" font-weight="700">Docker</text>
+  <circle cx="620" cy="300" r="11" fill="#0A0E14" stroke="#fff" stroke-width="2"/><circle cx="620" cy="300" r="6.5" fill="#fff"/><text x="620" y="330" text-anchor="middle" font-size="11.5" fill="#E6EDF3" font-weight="700">PostgreSQL</text>
+  <circle cx="740" cy="300" r="11" fill="#0A0E14" stroke="#fff" stroke-width="2"/><circle cx="740" cy="300" r="6.5" fill="#fff"/><text x="752" y="330" text-anchor="start" font-size="11.5" fill="#E6EDF3" font-weight="700">Queues</text>
+  <circle cx="740" cy="400" r="11" fill="#0A0E14" stroke="#fff" stroke-width="2"/><circle cx="740" cy="400" r="6.5" fill="#fff"/><text x="752" y="430" text-anchor="start" font-size="11.5" fill="#E6EDF3" font-weight="700">Automation</text>
+  <g><rect x="46" y="289" width="32" height="22" rx="11" fill="#22D3EE"/><text x="62" y="304" text-anchor="middle" font-size="11" font-weight="800" fill="#0A0E14">BE</text></g>
+  <g><rect x="36" y="139" width="32" height="22" rx="11" fill="#FBBF24"/><text x="52" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#0A0E14">IN</text></g>
+  <g><rect x="326" y="99" width="32" height="22" rx="11" fill="#F472B6"/><text x="342" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#0A0E14">AI</text></g>
+  <g><rect x="174" y="171" width="32" height="22" rx="11" fill="#4ADE80"/><text x="190" y="186" text-anchor="middle" font-size="11" font-weight="800" fill="#0A0E14">CL</text></g>
+  <g><rect x="566" y="169" width="32" height="22" rx="11" fill="#A78BFA"/><text x="582" y="184" text-anchor="middle" font-size="11" font-weight="800" fill="#0A0E14">DB</text></g>
+  <path d="M0 552H1000" stroke="#1C2633"/>
+  <path d="M40,582 h26" stroke="#22D3EE" stroke-width="6" stroke-linecap="round"/><text x="76" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">BACKEND LINE</text><path d="M208,582 h26" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/><text x="244" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">INFRA LINE</text><path d="M376,582 h26" stroke="#F472B6" stroke-width="6" stroke-linecap="round"/><text x="412" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">AI LINE</text><path d="M544,582 h26" stroke="#4ADE80" stroke-width="6" stroke-linecap="round"/><text x="580" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">CLIENT LINE</text><path d="M712,582 h26" stroke="#A78BFA" stroke-width="6" stroke-linecap="round"/><text x="748" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">DATA SPUR</text>
+  <circle cx="880" cy="582" r="7" fill="#0A0E14" stroke="#fff" stroke-width="1.6"/><circle cx="880" cy="582" r="4" fill="#fff"/>
+  <text x="894" y="586" font-size="11" fill="#7D8A9A" letter-spacing="1.5">INTERCHANGE</text>
+</g>
+<rect x=".5" y=".5" width="999" height="619" rx="17.5" fill="none" stroke="#1C2633"/>
+</svg>
