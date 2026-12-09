@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="t d">
+<title id="t">Overview — Siddharth Bansal</title>
+<desc id="d">Siddharth Bansal — system architect and backend engineer. Designs ERP platforms, financial systems and the automation that keeps them running. Disciplines: backend, infrastructure, AI automation, Android. Working principle: if it can be automated, it should be. Figure: clients, API gateway, ERP, ledger and reconciliation-engine services on an event bus, with Postgres and OCR workers.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328}
+  .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  .serif{font-family:Georgia,'Iowan Old Style','Times New Roman',Times,serif}
+  .z{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:8px;fill:#8C959F;text-anchor:middle}
+  .k{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:9px;letter-spacing:1px;fill:#8C959F}
+  .v{font-size:12.5px;fill:#1F2328}
+  .label{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:1.6px;fill:#C4450C}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<rect width="1000" height="460" fill="#FFFFFF"/>
+<g stroke="#D1D9E0" fill="none"><text x="95" y="10" class="z">1</text><text x="95" y="456" class="z">1</text><text x="257" y="10" class="z">2</text><text x="257" y="456" class="z">2</text><path d="M176 0v14M176 446v14"/><text x="419" y="10" class="z">3</text><text x="419" y="456" class="z">3</text><path d="M338 0v14M338 446v14"/><text x="581" y="10" class="z">4</text><text x="581" y="456" class="z">4</text><path d="M500 0v14M500 446v14"/><text x="743" y="10" class="z">5</text><text x="743" y="456" class="z">5</text><path d="M662 0v14M662 446v14"/><text x="905" y="10" class="z">6</text><text x="905" y="456" class="z">6</text><path d="M824 0v14M824 446v14"/><text x="7" y="125" class="z">A</text><text x="993" y="125" class="z">A</text><text x="7" y="341" class="z">B</text><text x="993" y="341" class="z">B</text><path d="M0 230h14M986 230h14"/></g>
+<rect x=".5" y=".5" width="999" height="459" fill="none" stroke="#D1D9E0"/>
+<rect x="14" y="14" width="972" height="432" fill="none" stroke="#8C959F" stroke-opacity=".7"/>
+<path d="M14 400H986" stroke="#8C959F" stroke-opacity=".7"/>
+<text x="28" y="418" class="k">DRAWN BY</text><text x="28" y="436" class="v">Siddharth Bansal</text><path d="M234 400V446" stroke="#D1D9E0"/><text x="248" y="418" class="k">TITLE</text><text x="248" y="436" class="v">Overview</text><path d="M484 400V446" stroke="#D1D9E0"/><text x="498" y="418" class="k">DISCIPLINE</text><text x="498" y="436" class="v">Systems architecture</text><path d="M734 400V446" stroke="#D1D9E0"/><text x="748" y="418" class="k">SHEET</text><text x="748" y="436" class="v">01 of 03</text><path d="M854 400V446" stroke="#D1D9E0"/><text x="868" y="418" class="k">REV</text><text x="868" y="436" class="v">2026.12</text>
+
+  <defs>
+    <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#59636E"/></marker>
+    <marker id="aha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#C4450C"/></marker>
+    <path id="req" d="M780,96 V182 H900 V310"/>
+  </defs>
+
+  <text x="56" y="72" class="label">SHEET 01 — OVERVIEW</text>
+  <text x="54" y="138" font-size="52" font-weight="700" letter-spacing="-1.5">Siddharth Bansal</text>
+  <text x="56" y="180" font-size="18" fill="#1F2328">System architect and backend engineer.</text>
+  <text x="56" y="207" font-size="17" style="fill:#59636E">I design ERP platforms, financial systems</text>
+  <text x="56" y="232" font-size="17" style="fill:#59636E">and the automation that keeps them running.</text>
+
+  <path d="M56 268H520" stroke="#D1D9E0"/>
+  <text x="56" y="296" class="k">DISCIPLINES</text>
+  <text x="56" y="317" font-size="14.5">Backend · Infrastructure · AI automation · Android</text>
+  <text x="56" y="350" class="k">WORKING PRINCIPLE</text>
+  <text x="56" y="372" font-size="15" class="serif" font-style="italic">“If it can be automated, it should be.”</text>
+
+  <path d="M580 52V382" stroke="#D1D9E0" stroke-dasharray="2 4"/>
+
+  <!-- Fig. 1 -->
+  <g>
+    <rect x="700" y="60" width="160" height="36" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.25"/>
+    <text x="780" y="82" class="mono" font-size="11.5" text-anchor="middle">web + android</text>
+    <rect x="700" y="128" width="160" height="36" fill="#FFFFFF" stroke="#C4450C" stroke-width="1.25"/>
+    <text x="780" y="150" class="mono" font-size="11.5" text-anchor="middle">api gateway</text>
+    <rect x="610" y="200" width="100" height="36" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.25"/>
+    <text x="660" y="222" class="mono" font-size="11.5" text-anchor="middle">erp</text>
+    <rect x="730" y="200" width="100" height="36" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.25"/>
+    <text x="780" y="222" class="mono" font-size="11.5" text-anchor="middle">ledger</text>
+    <rect x="850" y="200" width="100" height="36" fill="#FFFFFF" stroke="#C4450C" stroke-width="1.25"/>
+    <text x="900" y="222" class="mono" font-size="11.5" text-anchor="middle">recon engine</text>
+    <rect x="850" y="310" width="100" height="36" fill="#FFFFFF" stroke="#C4450C" stroke-width="1.25"/>
+    <text x="900" y="332" class="mono" font-size="11.5" text-anchor="middle">ocr workers</text>
+
+    <path d="M670,310 v28 a50,7 0 0 0 100,0 v-28" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.25"/>
+    <ellipse cx="720" cy="310" rx="50" ry="7" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.25"/>
+    <text x="720" y="336" class="mono" font-size="11.5" text-anchor="middle">postgres</text>
+
+    <path d="M780,182 H660 V198 M780,182 V198" stroke="#59636E" stroke-width="1" fill="none" marker-end="url(#ah)"/>
+    <path d="M660,236 V276 M780,236 V276" stroke="#59636E" stroke-width="1" fill="none" marker-end="url(#ah)"/>
+    <path d="M720,278 V301" stroke="#59636E" stroke-width="1" fill="none" marker-end="url(#ah)"/>
+    <path d="M610,278 H950" stroke="#1F2328" stroke-width="2"/>
+    <text x="612" y="270" class="mono" font-size="10" style="fill:#59636E">event bus</text>
+
+    <path d="M780,96 V126" stroke="#C4450C" stroke-width="1.5" fill="none" marker-end="url(#aha)"/>
+    <path d="M780,164 V182 H900 V198" stroke="#C4450C" stroke-width="1.5" fill="none" marker-end="url(#aha)"/>
+    <path d="M900,236 V308" stroke="#C4450C" stroke-width="1.5" fill="none" marker-end="url(#aha)"/>
+
+    <circle r="4" fill="#C4450C">
+      <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.7;1" calcMode="linear"><mpath href="#req"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.66;.72;1" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="950" y="376" font-size="13" class="serif" font-style="italic" text-anchor="end" style="fill:#59636E">Fig. 1 — The shape of the systems I build.</text>
+</svg>

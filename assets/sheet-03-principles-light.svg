@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="t d">
+<title id="t">Principles — Siddharth Bansal</title>
+<desc id="d">A good developer writes code. A great engineer builds systems that survive scale, chaos, and time. Obsessions: scale, performance, system design, clean architecture, automation.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1F2328}
+  .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  .serif{font-family:Georgia,'Iowan Old Style','Times New Roman',Times,serif}
+  .z{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:8px;fill:#8C959F;text-anchor:middle}
+  .k{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:9px;letter-spacing:1px;fill:#8C959F}
+  .v{font-size:12.5px;fill:#1F2328}
+  .label{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:1.6px;fill:#C4450C}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<rect width="1000" height="420" fill="#FFFFFF"/>
+<g stroke="#D1D9E0" fill="none"><text x="95" y="10" class="z">1</text><text x="95" y="416" class="z">1</text><text x="257" y="10" class="z">2</text><text x="257" y="416" class="z">2</text><path d="M176 0v14M176 406v14"/><text x="419" y="10" class="z">3</text><text x="419" y="416" class="z">3</text><path d="M338 0v14M338 406v14"/><text x="581" y="10" class="z">4</text><text x="581" y="416" class="z">4</text><path d="M500 0v14M500 406v14"/><text x="743" y="10" class="z">5</text><text x="743" y="416" class="z">5</text><path d="M662 0v14M662 406v14"/><text x="905" y="10" class="z">6</text><text x="905" y="416" class="z">6</text><path d="M824 0v14M824 406v14"/><text x="7" y="115" class="z">A</text><text x="993" y="115" class="z">A</text><text x="7" y="311" class="z">B</text><text x="993" y="311" class="z">B</text><path d="M0 210h14M986 210h14"/></g>
+<rect x=".5" y=".5" width="999" height="419" fill="none" stroke="#D1D9E0"/>
+<rect x="14" y="14" width="972" height="392" fill="none" stroke="#8C959F" stroke-opacity=".7"/>
+<path d="M14 360H986" stroke="#8C959F" stroke-opacity=".7"/>
+<text x="28" y="378" class="k">DRAWN BY</text><text x="28" y="396" class="v">Siddharth Bansal</text><path d="M234 360V406" stroke="#D1D9E0"/><text x="248" y="378" class="k">TITLE</text><text x="248" y="396" class="v">Principles</text><path d="M484 360V406" stroke="#D1D9E0"/><text x="498" y="378" class="k">DISCIPLINE</text><text x="498" y="396" class="v">Systems architecture</text><path d="M734 360V406" stroke="#D1D9E0"/><text x="748" y="378" class="k">SHEET</text><text x="748" y="396" class="v">03 of 03</text><path d="M854 360V406" stroke="#D1D9E0"/><text x="868" y="378" class="k">REV</text><text x="868" y="396" class="v">2026.12</text>
+
+  <text x="56" y="68" class="label">SHEET 03 — PRINCIPLES</text>
+  <text x="48" y="150" class="serif" font-size="88" style="fill:#C4450C" opacity=".9">“</text>
+  <text x="100" y="126" class="serif" font-size="29" style="fill:#59636E">A good developer writes code.</text>
+  <text x="100" y="170" class="serif" font-size="29">A great engineer builds systems that survive</text>
+  <text x="100" y="214" class="serif" font-size="29"><tspan style="fill:#C4450C" font-style="italic">scale</tspan>, <tspan style="fill:#C4450C" font-style="italic">chaos</tspan>, and <tspan style="fill:#C4450C" font-style="italic">time</tspan>.</text>
+  <path d="M40 248H960" stroke="#D1D9E0"/>
+  
+    <text x="56" y="290" class="mono" font-size="11" style="fill:#C4450C">01</text>
+    <text x="56" y="318" font-size="16" font-weight="600">Scale</text><path d="M224 272V332" stroke="#D1D9E0"/>
+    <text x="244" y="290" class="mono" font-size="11" style="fill:#C4450C">02</text>
+    <text x="244" y="318" font-size="16" font-weight="600">Performance</text><path d="M408 272V332" stroke="#D1D9E0"/>
+    <text x="428" y="290" class="mono" font-size="11" style="fill:#C4450C">03</text>
+    <text x="428" y="318" font-size="16" font-weight="600">System design</text><path d="M592 272V332" stroke="#D1D9E0"/>
+    <text x="612" y="290" class="mono" font-size="11" style="fill:#C4450C">04</text>
+    <text x="612" y="318" font-size="16" font-weight="600">Clean architecture</text><path d="M776 272V332" stroke="#D1D9E0"/>
+    <text x="796" y="290" class="mono" font-size="11" style="fill:#C4450C">05</text>
+    <text x="796" y="318" font-size="16" font-weight="600">Automation</text>
+</svg>

@@ -1,88 +1,43 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-01-overview-dark.svg"/>
+  <img src="./assets/sheet-01-overview-light.svg" width="100%" alt="Siddharth Bansal — system architect and backend engineer. I design ERP platforms, financial systems and the automation that keeps them running."/>
+</picture>
 
-<img src="./assets/hero.svg" width="100%" alt="SID//OS — Siddharth Bansal · System Architect / Backend Engineer / AI Builder · Designing systems that shouldn't work… but do."/>
+<br/><br/>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-02-capabilities-dark.svg"/>
+  <img src="./assets/sheet-02-capabilities-light.svg" width="100%" alt="Stack by layer — Client: React, Next.js, Vite, Tailwind CSS, Kotlin, Android. Interface: REST, GraphQL, Apollo Server, WebSockets. Services: Node.js, TypeScript, Fastify, Express, Java. Data: PostgreSQL, MySQL, MongoDB, Redis, Firebase. Platform: AWS, Docker, Linux, NGINX, Terraform, Ansible, CI/CD. Cross-cutting AI and automation: OCR pipelines, document parsing, PDF intelligence, AI agents, reconciliation, workflows."/>
+</picture>
 
-&nbsp;
+<br/><br/>
 
-### `01` &nbsp;handshake
+### Now building
 
-```http
-GET /v1/engineers/siddharth HTTP/2
-Host: github.com
-Accept: application/json
-```
+| | Project | Focus |
+|:--|:--|:--|
+| `01` | **Enterprise ERP Ecosystem** | A modular ERP platform designed for enterprise scale |
+| `02` | **AI Reconciliation Engine** | Matching financial documents automatically with OCR and AI |
+| `03` | **Distributed Microservices** | Event-driven services that scale independently |
+| `04` | **Scalable Financial Systems** | Backends where correctness comes before everything else |
+| `05` | **Automation Infrastructure** | Pipelines that take manual work out of operations |
 
-```json
-{
-  "name": "Siddharth Bansal",
-  "roles": [
-    "System Architect",
-    "Backend Engineer",
-    "Android Developer",
-    "Infrastructure Builder"
-  ],
-  "currently_building": [
-    "Enterprise ERP Ecosystem",
-    "AI Reconciliation Engines",
-    "Distributed Microservices",
-    "Scalable Financial Systems",
-    "Automation Infrastructure"
-  ],
-  "obsessions": ["scale", "performance", "system design",
-                 "clean architecture", "automation"],
-  "mindset": "If it can be automated, it should be."
-}
-```
+<br/>
 
-&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-03-principles-dark.svg"/>
+  <img src="./assets/sheet-03-principles-light.svg" width="100%" alt="A good developer writes code. A great engineer builds systems that survive scale, chaos, and time. Obsessions: scale, performance, system design, clean architecture, automation."/>
+</picture>
 
-### `02` &nbsp;network map
+<br/><br/>
 
-<div align="center">
-<img src="./assets/stack-map.svg" width="100%" alt="Tech stack as a metro map — Backend line: Node.js, TypeScript, Fastify, Express, Docker, GraphQL, PostgreSQL, Queues, WebSockets, Redis · Infra line: Linux, Git, NGINX, Docker, AWS, Terraform, Automation, Ansible, CI/CD · AI line: OCR pipelines, PDF intelligence, document parsing, reconciliation, AI agents · Client line: JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Kotlin, Android, Firebase · Data spur: PostgreSQL, MongoDB, MySQL"/>
-</div>
+### Activity
 
-&nbsp;
-
-### `03` &nbsp;status
-
-<div align="center">
-<img src="./assets/status.svg" width="100%" alt="Status page — all systems operational: Enterprise ERP Ecosystem, AI Reconciliation Engine, Distributed Microservices, Scalable Financial Systems, Automation Infrastructure"/>
-</div>
-
-&nbsp;
-
-### `04` &nbsp;commit telemetry
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddharth123bansal/siddharth123bansal/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/siddharth123bansal/siddharth123bansal/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
+  <img src="https://raw.githubusercontent.com/siddharth123bansal/siddharth123bansal/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph"/>
 </picture>
-</div>
 
-&nbsp;
+### Contact
 
-### `05` &nbsp;philosophy
-
-<div align="center">
-<img src="./assets/philosophy.svg" width="100%" alt="git log --graph: init — write code (good developer) → branch 'systems': survive scale, survive chaos, survive time → merged into main as great engineer. A good developer writes code. A great engineer builds systems that survive scale, chaos, and time."/>
-</div>
-
-&nbsp;
-
-### `06` &nbsp;open a connection
-
-<div align="center">
-
-<a href="https://linkedin.com/in/siddharth-bansal-945b77201"><img src="./assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
-&nbsp;
-<a href="https://instagram.com/bsiddharth1302"><img src="./assets/btn-instagram.svg" height="56" alt="Instagram"/></a>
-
-&nbsp;
-
-<img src="./assets/footer.svg" width="100%" alt="booting future… ok · loading scalable systems… ok · initializing architecture… ok · status: unstoppable"/>
-
-</div>
+[LinkedIn](https://linkedin.com/in/siddharth-bansal-945b77201) &nbsp;·&nbsp; [Instagram](https://instagram.com/bsiddharth1302)
